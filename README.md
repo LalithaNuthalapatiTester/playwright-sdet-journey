@@ -12,3 +12,4 @@ My learning path in test automation with Playwright and JavaScript.
 - Writing tests with page.goto, click and expect
 - Reading test failures
 - Pushing code to GitHub
+- practicing

@@ -1,12 +1,16 @@
-    const {test,expect} = require('@playwright/test');
+const { test, expect } = require('@playwright/test');
 
-    test('Get started link opens intro page', async ({ page }) => {
-        await page.goto('https://playwright.dev/');
-        await page.getByRole('link', { name: 'Get started' }).click();
-        await expect(page).toHaveURL('https://playwright.dev/docs/intro');
-    });
+const url = 'https://playwright.dev/';
+const linkname = 'Get started';
+const expectedtitle = '*Playwright';
 
-    test('home page has the right title', async ({ page }) => {
-        await page.goto('https://playwright.dev/');
-        await expect(page).toHaveTitle(/Playwright/);
+test('should have title', async ({ page }) => {
+    await page.goto(url);
+    await expect(page).toHaveTitle(/.*Playwright/);
+});
+
+test('get started link opens intro page', async ({ page }) => {
+    await page.goto(url);
+    await page.getByRole('link', { name: linkname }).click();
+    await expect(page).toHaveURL(/.*intro/);
 });

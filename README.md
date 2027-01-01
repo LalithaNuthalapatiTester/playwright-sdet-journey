@@ -13,3 +13,4 @@ My learning path in test automation with Playwright and JavaScript.
 - Reading test failures
 - Pushing code to GitHub
 - practicing
+- Again

@@ -26,13 +26,13 @@
     test('Docs link opens docs page', async ({ page }) => {
         await openWebsite(page);
         await clickLink(page, 'Docs');
-        await expect(page).toHaveURL(/.*docs/);
+        await expect(page).toHaveURL(/.*docs\/intro/);
     });
 
     test('API link opens API page', async ({ page }) => {
         await openWebsite(page);
-        await clickLink(page, 'API');
-        await expect(page).toHaveURL(/.*api/);
+        clickLink(page, 'API');
+        await expect(page).toHaveURL(/.*docs\/api/);
     });
 
 
